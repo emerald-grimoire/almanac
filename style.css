@@ -72,3 +72,4 @@ nav button[aria-current=page]{background:#0b1d16;transform:translateY(-4px);box-
 details summary{cursor:pointer;color:var(--mute);margin-top:8px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .old{white-space:pre-wrap;border-left:2px solid var(--line);padding-left:10px}
+li.how{display:block}li.how ul,li.how ol{margin:6px 0 0;padding-left:18px}li.how ol{list-style:decimal}li.how ol li{display:list-item;border:0;padding:2px 0}li select{max-width:52%}li input[type=date]{width:8.5em;font-size:.8rem;padding:3px}
