@@ -1,0 +1,50 @@
+{
+ "app": "The 2027 Almanac",
+ "format": 1,
+ "records": [
+  {
+   "id": "bill_geico",
+   "type": "bill",
+   "name": "Geico",
+   "amt": 233.97,
+   "day": 22
+  },
+  {
+   "id": "bill_ui",
+   "type": "bill",
+   "name": "UI",
+   "amt": 70,
+   "day": 15,
+   "hi": 100
+  },
+  {
+   "id": "bill_scg",
+   "type": "bill",
+   "name": "SCG",
+   "amt": 70,
+   "day": 12
+  },
+  {
+   "id": "bill_tmobile",
+   "type": "bill",
+   "name": "T-Mobile",
+   "amt": 88.14,
+   "day": 10
+  },
+  {
+   "id": "bill_amazon",
+   "type": "bill",
+   "name": "Amazon",
+   "amt": 15,
+   "day": 0
+  },
+  {
+   "id": "bill_amzvideo",
+   "type": "bill",
+   "name": "Amazon Video",
+   "amt": 15,
+   "day": 0,
+   "hi": 20
+  }
+ ]
+}
