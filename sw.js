@@ -1,5 +1,5 @@
 // Change VERSION whenever app files change.
-const VERSION='almanac-v9';
+const VERSION='almanac-v10';
 const SHELL=['./','index.html','style.css','app.js','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('almanac-')&&x!==VERSION).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
